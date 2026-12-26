@@ -1,0 +1,17 @@
+{
+  "version": "2.1.0",
+  "notes": "تحديث تلقائي: البرنامج بيفحص وينزّل التحديث في الخلفية ويسطّبه صامت لما يقفل.",
+  "windows": {
+    "parts": [
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.0/Shannar-Setup-2.1.0.exe.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.0/Shannar-Setup-2.1.0.exe.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.0/Shannar-Setup-2.1.0.exe.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.0/Shannar-Setup-2.1.0.exe.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.0/Shannar-Setup-2.1.0.exe.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.0/Shannar-Setup-2.1.0.exe.part6"
+    ],
+    "file": "Shannar-Setup-2.1.0.exe",
+    "kind": "setup",
+    "sha256": "8850adbe9bd3c1c5b2532091578eed3a7e16dbd2cc6c4a9af01ac621f68e176b"
+  }
+}
