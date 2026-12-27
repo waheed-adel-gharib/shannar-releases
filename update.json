@@ -1,17 +1,17 @@
 {
-  "version": "2.1.1",
-  "notes": "تحديث 2.1.1: أزرار الهيدر بلون واحد.",
+  "version": "2.1.2",
+  "notes": "الخط أوضح، إغلاق بـ Ctrl+Q، إصلاح الطباعة والـPDF، الحفظ الفوري للملاحظات، وفصل العقد عن الشروط.",
   "windows": {
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.1/Shannar-Setup-2.1.1.exe.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.1/Shannar-Setup-2.1.1.exe.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.1/Shannar-Setup-2.1.1.exe.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.1/Shannar-Setup-2.1.1.exe.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.1/Shannar-Setup-2.1.1.exe.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.1/Shannar-Setup-2.1.1.exe.part6"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part6"
     ],
-    "file": "Shannar-Setup-2.1.1.exe",
+    "file": "Shannar-Setup-2.1.2.exe",
     "kind": "setup",
-    "sha256": "576ee29a3664fa37181249b3946a42d06ad298de7dd16f6825c06818d50fdc1c"
+    "sha256": "d900fd4d6b41357e6924deee9e27bd4e2020ce10f9b485c1dab9d408bdaeff4e"
   }
 }
