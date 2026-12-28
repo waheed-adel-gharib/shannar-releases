@@ -1,17 +1,16 @@
 {
-  "version": "2.1.2",
-  "notes": "الخط أوضح، إغلاق بـ Ctrl+Q، إصلاح الطباعة والـPDF، الحفظ الفوري للملاحظات، وفصل العقد عن الشروط.",
+  "version": "2.1.3",
+  "notes": "نسخة 2.1.3: سطر تلميح الشروط في سطر واحد، والشريط السفلي بنفس عرض الشريط العلوي مع ترتيب جديد (ترحيل يمين / طباعة شمال / سطر الترحيب في النص) وزوايا مستقيمة وزرار طباعة أخضر.",
   "windows": {
-    "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.2/Shannar-Setup-2.1.2.exe.part6"
-    ],
-    "file": "Shannar-Setup-2.1.2.exe",
+    "file": "Shannar-Setup-2.1.3.exe",
     "kind": "setup",
-    "sha256": "d900fd4d6b41357e6924deee9e27bd4e2020ce10f9b485c1dab9d408bdaeff4e"
+    "sha256": "23cf8a54759d77b8d646ae14c6bbed60218de1b66aaa860fa5f07a8dbb3d209f",
+    "parts": [
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.3/Shannar-Setup-2.1.3.exe.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.3/Shannar-Setup-2.1.3.exe.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.3/Shannar-Setup-2.1.3.exe.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.3/Shannar-Setup-2.1.3.exe.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.1.3/Shannar-Setup-2.1.3.exe.part5"
+    ]
   }
 }
