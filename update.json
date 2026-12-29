@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0",
-  "notes": "نسخة 2.2.0: غلاف أعمال الدكت بقى QUOTATION / HVAC DUCTWORKS، وقسم واحد «العروض المختارة» ب٧ كروت بأسماء العروض، والمحرر فيه أزرار القسم وإضافة صف جديد وإضافة عمود جديد، وبيانات العميل بتتحفظ جوه العرض وترجع لوحدها، والجامع ٥ صفحات زي ما هو.",
+  "version": "2.2.1",
+  "notes": "نسخة 2.2.1: مؤشر الكتابة بقى أزرق واضح في كل الخانات، والتعديل بينعكس ويتحفظ ويطبع، وصفحة الملخص المالي بتظهر لأي عرض فيه جدول ملخص قبل التفاصيل، والشريط السفلي ثابت، وعرض الكروت اتوسّع.",
   "windows": {
-    "file": "Shannar-Setup-2.2.0.exe",
+    "file": "Shannar-Setup-2.2.1.exe",
     "kind": "setup",
-    "sha256": "b6000788e30f1973a1b164cf1f655b6f42be857cbdb8adb29b9a3c1923ec170f",
+    "sha256": "19d9f3a1d08e5d9d574daa136b249ef1ed8786dfd9f1fa9d4da53d3ecb64f947",
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.0/Shannar-Setup-2.2.0.exe.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.0/Shannar-Setup-2.2.0.exe.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.0/Shannar-Setup-2.2.0.exe.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.0/Shannar-Setup-2.2.0.exe.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.0/Shannar-Setup-2.2.0.exe.part5"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part5"
     ]
   }
 }
