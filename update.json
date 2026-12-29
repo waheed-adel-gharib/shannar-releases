@@ -1,16 +1,16 @@
 {
- "version": "2.2.2",
- "notes": "نسخة 2.2.2: الملخص المالي بيظهر من جدول المجاميع، البرنامج بقى أسرع وما بيهنّقش مع الكتابة، حفظ العرض بيرجّع الصفحة فاضية ويقفل، النموذج الجديد بيتحفظ ككارت نموذج، أزرار النوع/البراند/القدرة بتحدّث البيان، والخانات الفاضية ما بتطلعش في الغلاف.",
+ "version": "2.2.3",
+ "notes": "نسخة 2.2.3: كروت العروض بقت أقصر وأخف ومن غير سطر «سجل عميل»، وأزرار الفيلا بقت فتح/تعديل/حذف زي باقي الكروت. الختم اتحرك يمين وفوق شوية، والكلام ما بينزلش تحت صورة المدن في أي صفحة. زرار اتجاه النص بقى يحكم الكتابة والطباعة مع بعض. اتشالت جمل الشرح من محرر العرض.",
  "windows": {
-  "file": "Shannar-Setup-2.2.2.exe",
+  "file": "Shannar-Setup-2.2.3.exe",
   "kind": "setup",
-  "sha256": "15196320882a028b887952a094fc86ea58e343cc41cb130bad820a267bb3a81f",
+  "sha256": "4b302ca49ae78819c9f37e60a8469392d118a715bfbd6e60aaf6c8f1115f5659",
   "parts": [
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part1",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part2",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part3",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part4",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part5"
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part1",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part2",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part3",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part4",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part5"
   ]
  }
 }
