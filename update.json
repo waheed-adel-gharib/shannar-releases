@@ -1,16 +1,16 @@
 {
-  "version": "2.2.1",
-  "notes": "نسخة 2.2.1: مؤشر الكتابة بقى أزرق واضح في كل الخانات، والتعديل بينعكس ويتحفظ ويطبع، وصفحة الملخص المالي بتظهر لأي عرض فيه جدول ملخص قبل التفاصيل، والشريط السفلي ثابت، وعرض الكروت اتوسّع.",
-  "windows": {
-    "file": "Shannar-Setup-2.2.1.exe",
-    "kind": "setup",
-    "sha256": "19d9f3a1d08e5d9d574daa136b249ef1ed8786dfd9f1fa9d4da53d3ecb64f947",
-    "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.1/Shannar-Setup-2.2.1.exe.part5"
-    ]
-  }
+ "version": "2.2.2",
+ "notes": "نسخة 2.2.2: الملخص المالي بيظهر من جدول المجاميع، البرنامج بقى أسرع وما بيهنّقش مع الكتابة، حفظ العرض بيرجّع الصفحة فاضية ويقفل، النموذج الجديد بيتحفظ ككارت نموذج، أزرار النوع/البراند/القدرة بتحدّث البيان، والخانات الفاضية ما بتطلعش في الغلاف.",
+ "windows": {
+  "file": "Shannar-Setup-2.2.2.exe",
+  "kind": "setup",
+  "sha256": "15196320882a028b887952a094fc86ea58e343cc41cb130bad820a267bb3a81f",
+  "parts": [
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part1",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part2",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part3",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part4",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.2/Shannar-Setup-2.2.2.exe.part5"
+  ]
+ }
 }
