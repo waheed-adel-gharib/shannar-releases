@@ -1,18 +1,18 @@
 {
-  "version": "2.3.4",
-  "notes": "تحديث 2.3.4: صندوق الإجمالي بيظهر تحت الجدول في كل العروض والضريبة والخصم جواه فوق الإجمالي بستايل مختلف، رقم السجل بيتثبت لكل عميل وما بيتغيرش، وتعديل نسخة العميل ما بيتحفظش لوحده.",
-  "windows": {
-    "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.2.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.2.part6",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part7"
-    ],
-    "file": "Shannar-Setup-2.3.4.exe",
-    "kind": "setup",
-    "sha256": "4114c436fda924a8d70c5e3f3b714ebc0c91c9ba56db774fd7d24f1b5514530a"
-  }
+ "version": "2.3.5",
+ "notes": "تحديث تلقائي: البرنامج بيفحص وينزّل التحديث في الخلفية ويسطّبه صامت لما يقفل.",
+ "windows": {
+  "parts": [
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part1",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part2",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part3",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part4",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part5",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part6",
+   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part7"
+  ],
+  "file": "Shannar-Setup-2.3.5.exe",
+  "kind": "setup",
+  "sha256": "b85fd9100f10bea1b3db77ee6106269da1a528e556ae90e7060863ffae01a2bb"
+ }
 }
