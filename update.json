@@ -1,18 +1,18 @@
 {
-  "version": "2.3.6",
+  "version": "2.3.7",
   "notes": "تحديث تلقائي: البرنامج بيفحص وينزّل التحديث في الخلفية ويسطّبه صامت لما يقفل.",
   "windows": {
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part6",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part7"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part6",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part7"
     ],
-    "file": "Shannar-Setup-2.3.6.exe",
+    "file": "Shannar-Setup-2.3.7.exe",
     "kind": "setup",
-    "sha256": "930631ecadcb1c47ad23f60ed81c7543be76ba3671d612e37211471770acd568"
+    "sha256": "537bbddae5b5fb16fe3431df207855c035faa59addfb9ff5a8017b407120797c"
   }
 }
