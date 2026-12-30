@@ -1,18 +1,18 @@
 {
-  "version": "2.3.3",
-  "notes": "تحديث 2.3.3: جداول العروض كلها بقت ٢٠٠ مللي (هامش ٥ مللي من كل ناحية، وآخر عمود ما بيتقطعش)، واتشال «مطالبة مالية» من المحرر والطباعة، والتاريخ ورقم السجل بيتحطوا لوحدهم.",
+  "version": "2.3.4",
+  "notes": "تحديث 2.3.4: صندوق الإجمالي بيظهر تحت الجدول في كل العروض والضريبة والخصم جواه فوق الإجمالي بستايل مختلف، رقم السجل بيتثبت لكل عميل وما بيتغيرش، وتعديل نسخة العميل ما بيتحفظش لوحده.",
   "windows": {
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part6",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part7"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part6",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.4/Shannar-Setup-2.3.4.part7"
     ],
-    "file": "Shannar-Setup-2.3.3.exe",
+    "file": "Shannar-Setup-2.3.4.exe",
     "kind": "setup",
-    "sha256": "3780b7d0d2ebbc1c73f16e66d99ec1922d9f84f81572d57aa041bcb18a0529cf"
+    "sha256": "4114c436fda924a8d70c5e3f3b714ebc0c91c9ba56db774fd7d24f1b5514530a"
   }
 }
