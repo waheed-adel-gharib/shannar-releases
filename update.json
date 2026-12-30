@@ -1,18 +1,18 @@
 {
- "version": "2.3.5",
- "notes": "تحديث تلقائي: البرنامج بيفحص وينزّل التحديث في الخلفية ويسطّبه صامت لما يقفل.",
- "windows": {
-  "parts": [
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part1",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part2",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part3",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part4",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part5",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part6",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.5/Shannar-Setup-2.3.5.part7"
-  ],
-  "file": "Shannar-Setup-2.3.5.exe",
-  "kind": "setup",
-  "sha256": "b85fd9100f10bea1b3db77ee6106269da1a528e556ae90e7060863ffae01a2bb"
- }
+  "version": "2.3.6",
+  "notes": "تحديث تلقائي: البرنامج بيفحص وينزّل التحديث في الخلفية ويسطّبه صامت لما يقفل.",
+  "windows": {
+    "parts": [
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part6",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.6/Shannar-Setup-2.3.6.part7"
+    ],
+    "file": "Shannar-Setup-2.3.6.exe",
+    "kind": "setup",
+    "sha256": "930631ecadcb1c47ad23f60ed81c7543be76ba3671d612e37211471770acd568"
+  }
 }
