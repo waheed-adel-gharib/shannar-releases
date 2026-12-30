@@ -1,16 +1,18 @@
 {
-  "version": "2.3.0",
-  "notes": "تحديث 2.3.0: المحرر والعناوين الثابتة، مكتبة البنود جوه المحرر، كل جدول في صفحة والنصوص في صفحة، والتعديل والطباعة على العرض المختار للعميل.",
+  "version": "2.3.2",
+  "notes": "تحديث 2.3.2: تعديل نسخة العميل مابقاش يسرّب بند للعرض الأساسي، الخانات الفاضية مابتطلعش في الطباعة، اتشال صندوق الإجمالي المكرر، صفحة الشروط مابقتش تطلع في عقد الصيانة، ترقيم الصفوف بقى متسلسل، رقم السجل بيتولد تلقائي، العرض الجديد بيبدأ فاضي، ومعاينة العميل لازم تتعرض قبل الحفظ.",
   "windows": {
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part5"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part6",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part7"
     ],
-    "file": "Shannar-Setup-2.3.0.exe",
+    "file": "Shannar-Setup-2.3.2.exe",
     "kind": "setup",
-    "sha256": "b1e796f62119d92c1085d38ea7f1751fe016a9466beccb2734a16716b5364444"
+    "sha256": "2313e51ce4aee2e4fe6925e59152d4c8d375209c8937c1af427f70243121cad1"
   }
 }
