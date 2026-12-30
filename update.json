@@ -1,18 +1,18 @@
 {
-  "version": "2.3.2",
-  "notes": "تحديث 2.3.2: تعديل نسخة العميل مابقاش يسرّب بند للعرض الأساسي، الخانات الفاضية مابتطلعش في الطباعة، اتشال صندوق الإجمالي المكرر، صفحة الشروط مابقتش تطلع في عقد الصيانة، ترقيم الصفوف بقى متسلسل، رقم السجل بيتولد تلقائي، العرض الجديد بيبدأ فاضي، ومعاينة العميل لازم تتعرض قبل الحفظ.",
+  "version": "2.3.3",
+  "notes": "تحديث 2.3.3: جداول العروض كلها بقت ٢٠٠ مللي (هامش ٥ مللي من كل ناحية، وآخر عمود ما بيتقطعش)، واتشال «مطالبة مالية» من المحرر والطباعة، والتاريخ ورقم السجل بيتحطوا لوحدهم.",
   "windows": {
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part6",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.2/Shannar-Setup-2.3.2.part7"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part6",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.3/Shannar-Setup-2.3.3.part7"
     ],
-    "file": "Shannar-Setup-2.3.2.exe",
+    "file": "Shannar-Setup-2.3.3.exe",
     "kind": "setup",
-    "sha256": "2313e51ce4aee2e4fe6925e59152d4c8d375209c8937c1af427f70243121cad1"
+    "sha256": "3780b7d0d2ebbc1c73f16e66d99ec1922d9f84f81572d57aa041bcb18a0529cf"
   }
 }
