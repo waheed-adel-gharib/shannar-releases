@@ -1,16 +1,16 @@
 {
- "version": "2.2.3",
- "notes": "نسخة 2.2.3: كروت العروض بقت أقصر وأخف ومن غير سطر «سجل عميل»، وأزرار الفيلا بقت فتح/تعديل/حذف زي باقي الكروت. الختم اتحرك يمين وفوق شوية، والكلام ما بينزلش تحت صورة المدن في أي صفحة. زرار اتجاه النص بقى يحكم الكتابة والطباعة مع بعض. اتشالت جمل الشرح من محرر العرض.",
- "windows": {
-  "file": "Shannar-Setup-2.2.3.exe",
-  "kind": "setup",
-  "sha256": "4b302ca49ae78819c9f37e60a8469392d118a715bfbd6e60aaf6c8f1115f5659",
-  "parts": [
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part1",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part2",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part3",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part4",
-   "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.2.3/Shannar-Setup-2.2.3.exe.part5"
-  ]
- }
+  "version": "2.3.0",
+  "notes": "تحديث 2.3.0: المحرر والعناوين الثابتة، مكتبة البنود جوه المحرر، كل جدول في صفحة والنصوص في صفحة، والتعديل والطباعة على العرض المختار للعميل.",
+  "windows": {
+    "parts": [
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.0/Shannar-Setup-2.3.0.exe.part5"
+    ],
+    "file": "Shannar-Setup-2.3.0.exe",
+    "kind": "setup",
+    "sha256": "b1e796f62119d92c1085d38ea7f1751fe016a9466beccb2734a16716b5364444"
+  }
 }
