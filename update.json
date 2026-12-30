@@ -1,18 +1,18 @@
 {
-  "version": "2.3.7",
+  "version": "2.3.8",
   "notes": "تحديث تلقائي: البرنامج بيفحص وينزّل التحديث في الخلفية ويسطّبه صامت لما يقفل.",
   "windows": {
     "parts": [
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part1",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part2",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part3",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part4",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part5",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part6",
-      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.7/Shannar-Setup-2.3.7.part7"
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part1",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part2",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part3",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part4",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part5",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part6",
+      "https://github.com/waheed-adel-gharib/shannar-releases/releases/download/v2.3.8/Shannar-Setup-2.3.8.part7"
     ],
-    "file": "Shannar-Setup-2.3.7.exe",
+    "file": "Shannar-Setup-2.3.8.exe",
     "kind": "setup",
-    "sha256": "537bbddae5b5fb16fe3431df207855c035faa59addfb9ff5a8017b407120797c"
+    "sha256": "d836746a9c38d881c31c658e6453338801a7fe00ecb0ed0e03492148f484fb83"
   }
 }
